@@ -1,2 +1,2 @@
 # Yggdrasil
-Backend for the platform is yet to be named
+Backend for the platform that is yet to be named
